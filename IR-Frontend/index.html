@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="zh-TW">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>智慧型資安漏洞檢索與趨勢分析系統</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  </head>
+  <body>
+    <div class="top-bar">
+      <h1 class="header-title">🛡️ 智慧型資訊檢索與威脅情報趨勢分析系統</h1>
+      <div class="search-container">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="請描述資安漏洞情境或特徵..."
+        />
+        <button
+          class="btn btn-secondary"
+          id="expandBtn"
+          onclick="getSuggestions()"
+        >
+          💡 AI 語意擴展
+        </button>
+        <button
+          class="btn btn-primary"
+          id="searchBtn"
+          onclick="performSearch()"
+        >
+          開始檢索
+        </button>
+      </div>
+
+      <div class="filter-panel">
+        <div class="filter-item">
+          <label>受害框架/語言：</label>
+          <select id="fwFilter" onchange="performSearch()">
+            <option value="全部">全部項目</option>
+          </select>
+        </div>
+        <div class="filter-item">
+          <label>最低 CVSS 風險門檻：<span id="cvssVal">0.0</span></label>
+          <input
+            type="range"
+            id="cvssFilter"
+            min="0"
+            max="10"
+            step="0.5"
+            value="0.0"
+            oninput="document.getElementById('cvssVal').innerText = this.value"
+            onchange="performSearch()"
+          />
+        </div>
+      </div>
+
+      <div class="suggestions-area" id="suggestionBox" style="display: none">
+        <span style="font-size: 0.9rem; color: #64748b; margin-right: 10px"
+          >推薦擴展詞（點擊選取）：</span
+        >
+        <div id="suggestionList" style="display: inline-block"></div>
+      </div>
+    </div>
+
+    <div class="tabs-container">
+      <div class="tabs">
+        <button class="tab-btn active" onclick="switchTab('searchTab', this)">
+          📄 基礎檢索對照
+        </button>
+        <button class="tab-btn" onclick="switchTab('hybridTab', this)">
+          🎛️ 混合檢索實驗室
+        </button>
+        <button class="tab-btn" onclick="switchTab('graphTab', this)">
+          🕸️ 漏洞知識圖譜
+        </button>
+        <button class="tab-btn" onclick="switchTab('dashboardTab', this)">
+          📊 趨勢分析儀表板
+        </button>
+      </div>
+    </div>
+
+    <div class="main-wrapper">
+      <div id="searchTab" class="tab-content active">
+        <div class="results-grid">
+          <div class="column">
+            <h2>
+              <span>傳統關鍵字檢索 (BM25)</span
+              ><span id="bm25Count" class="count-badge"></span>
+            </h2>
+            <div id="bm25Results">
+              <div class="empty-state">請執行檢索以載入數據</div>
+            </div>
+            <div id="bm25Pagination" class="pagination-container"></div>
+          </div>
+          <div class="column">
+            <h2>
+              <span>AI 語意檢索 (Dense Vector)</span
+              ><span id="knnCount" class="count-badge"></span>
+            </h2>
+            <div id="knnResults">
+              <div class="empty-state">請執行檢索以載入數據</div>
+            </div>
+            <div id="knnPagination" class="pagination-container"></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="hybridTab" class="tab-content">
+        <div class="slider-card">
+          <div class="slider-labels">
+            <span style="color: #3b82f6">100% 關鍵字 (BM25)</span>
+            <span style="color: #64748b"
+              >動態融合權重平衡 (Alpha: <span id="alphaValue">0.5</span>)</span
+            >
+            <span style="color: #10b981">100% 語意向量 (KNN)</span>
+          </div>
+          <input
+            type="range"
+            id="hybridSlider"
+            min="0"
+            max="1"
+            step="0.1"
+            value="0.5"
+            oninput="updateHybrid()"
+          />
+        </div>
+        <div class="column" style="max-width: 1000px; margin: 0 auto">
+          <h2><span>動態洗牌重排結果 (Reranked)</span></h2>
+          <div id="hybridResults">
+            <div class="empty-state">等待系統融合權重分配</div>
+          </div>
+        </div>
+      </div>
+
+      <div id="graphTab" class="tab-content">
+        <div class="chart-card full-width" style="height: 620px">
+          <h2>🕸️ 關聯知識網路拓樸圖</h2>
+          <div id="networkGraph"></div>
+        </div>
+      </div>
+
+      <div id="dashboardTab" class="tab-content">
+        <div class="export-container">
+          <button class="btn btn-export" onclick="exportPDFReport()">
+            📥 匯出系統安全性分析報告 (PDF)
+          </button>
+        </div>
+        <div class="dashboard-grid" id="pdfExportArea">
+          <div
+            class="chart-card full-width"
+            id="evalChartContainer"
+            style="display: none"
+          >
+            <h2>🎯 檢索效能科學評估對照圖 (系統依據標準答案集自動運算)</h2>
+            <div class="chart-wrapper"><canvas id="evalChart"></canvas></div>
+          </div>
+          <div class="chart-card">
+            <h2>📊 相關漏洞受害框架佔比分佈</h2>
+            <div class="chart-wrapper">
+              <canvas id="frameworkChart"></canvas>
+            </div>
+          </div>
+          <div class="chart-card">
+            <h2>📈 歷史關聯漏洞發布趨勢圖</h2>
+            <div class="chart-wrapper"><canvas id="trendChart"></canvas></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="js/script.js" defer></script>
+  </body>
+</html>

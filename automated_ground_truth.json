@@ -1,0 +1,352 @@
+{
+    "xwiki script privilege code execution": [
+        "CVE-2020-15171"
+    ],
+    "wordpress form - contact form xss": [
+        "CVE-2022-1326"
+    ],
+    "stored xss creative addons": [
+        "CVE-2024-2924"
+    ],
+    "svg injection vulnerability": [
+        "CVE-2023-46238"
+    ],
+    "wordpress wp content security plugin xss": [
+        "CVE-2025-4579"
+    ],
+    "spring boot timing attack vulnerable versions": [
+        "CVE-2026-40972"
+    ],
+    "reflected xss wordpress plugin": [
+        "CVE-2024-12156"
+    ],
+    "ibm security verify access xss": [
+        "CVE-2024-40700"
+    ],
+    "praiseai subprocess sandbox bypass": [
+        "CVE-2026-39888"
+    ],
+    "wordpress client dash 2.1.4 xss": [
+        "CVE-2019-17071"
+    ],
+    "stored xss theme blvd shortcodes": [
+        "CVE-2023-5338"
+    ],
+    "wordpress easy accordion xss": [
+        "CVE-2022-4487"
+    ],
+    "npm pack workspace ignore": [
+        "CVE-2022-29244"
+    ],
+    "cross-site scripting dell emc isilon onefs": [
+        "CVE-2018-1186"
+    ],
+    "wordpress affiliate plugin full path disclosure": [
+        "CVE-2024-6562"
+    ],
+    "webmin 2.021 xss search": [
+        "CVE-2023-38309"
+    ],
+    "wordpress hypercomments privilege escalation": [
+        "CVE-2025-5701"
+    ],
+    "telegram bot xss vulnerability": [
+        "CVE-2025-13068"
+    ],
+    "zoneminder xss log.php": [
+        "CVE-2019-7339"
+    ],
+    "stored xss sina elementor widgets": [
+        "CVE-2025-6228"
+    ],
+    "cross-site scripting vulnerability reflection": [
+        "CVE-2024-45699"
+    ],
+    "google authenticator csrf xss": [
+        "CVE-2022-0875"
+    ],
+    "composer setup dll hijacking": [
+        "CVE-2020-15145"
+    ],
+    "spring boot jmx remote code execution": [
+        "CVE-2019-9186"
+    ],
+    "stored cross-site scripting vulnerability": [
+        "CVE-2024-24904"
+    ],
+    "wordpress scoreboard xss vulnerability": [
+        "CVE-2026-4083"
+    ],
+    "nvidia tensorrt-llm python executor vulnerability": [
+        "CVE-2025-23254"
+    ],
+    "wordpress enter addons stored xss widget": [
+        "CVE-2025-8687"
+    ],
+    "csrf ht event wordpress plugin": [
+        "CVE-2023-0496"
+    ],
+    "sanitize-html xmp vulnerability": [
+        "CVE-2026-44990"
+    ],
+    "php remote file inclusion": [
+        "CVE-2026-24609",
+        "CVE-2025-39399",
+        "CVE-2026-22456",
+        "CVE-2025-69004"
+    ],
+    "apache mod_macro out-of-bounds read": [
+        "CVE-2023-31122"
+    ],
+    "woocommerce psad unauthorized modification": [
+        "CVE-2024-1807"
+    ],
+    "cross site request forgery wordpress plugin": [
+        "CVE-2021-24178"
+    ],
+    "xss vulnerability review board": [
+        "CVE-2021-31330"
+    ],
+    "unauthenticated sql injection wordpress plugin": [
+        "CVE-2022-33965"
+    ],
+    "phpmyfaq csv injection": [
+        "CVE-2018-16651"
+    ],
+    "wordpress plugin reflected xss": [
+        "CVE-2021-24346"
+    ],
+    "auth stored xss mr.vibe vslider wordpress": [
+        "CVE-2023-25797"
+    ],
+    "wordpress wp live chat support xss name": [
+        "CVE-2018-9864"
+    ],
+    "stored xss wordpress plugin": [
+        "CVE-2024-13390",
+        "CVE-2025-1291"
+    ],
+    "dom-based stored xss ht mega": [
+        "CVE-2025-1261"
+    ],
+    "stored xss concrete cms atomik theme": [
+        "CVE-2026-8353"
+    ],
+    "wordpress getwid gutenberg data vulnerability": [
+        "CVE-2023-6959"
+    ],
+    "php local file inclusion": [
+        "CVE-2025-53447"
+    ],
+    "letterpress wordpress csrf": [
+        "CVE-2024-3590"
+    ],
+    "wordpress wp-emember csrfstoredxss": [
+        "CVE-2024-5077"
+    ],
+    "wordpress stored xss plugin": [
+        "CVE-2025-7810"
+    ],
+    "wordpress eventon unauthorized ajax settings retrieval": [
+        "CVE-2024-0236"
+    ],
+    "wordpress text snippets xss vulnerability": [
+        "CVE-2026-5748"
+    ],
+    "wordpress bellows accordion xss": [
+        "CVE-2023-5164"
+    ],
+    "wordpress forex calculators plugin vulnerability": [
+        "CVE-2024-13716"
+    ],
+    "cross-site scripting phpuploader": [
+        "CVE-2022-24435"
+    ],
+    "ghost 5.9.4 xss vulnerability": [
+        "CVE-2022-47194"
+    ],
+    "wordpress wp popups xss": [
+        "CVE-2022-4716"
+    ],
+    "xss vulnerability faculty evaluation system php mysqli": [
+        "CVE-2023-36118"
+    ],
+    "ibm security guardium xss vulnerability": [
+        "CVE-2023-47710"
+    ],
+    "x-forwarded-for cross-site-scripting wordpress": [
+        "CVE-2023-5560"
+    ],
+    "wordpress ocim-mp3 xss": [
+        "CVE-2016-10998"
+    ],
+    "vasion print log vulnerability": [
+        "CVE-2025-34188"
+    ],
+    "exponent cms stored xss attack": [
+        "CVE-2021-47931"
+    ],
+    "shibboleth idp httpresource ssl vulnerability": [
+        "CVE-2014-3603"
+    ],
+    "apache iotdb deserialization vulnerability": [
+        "CVE-2025-48459"
+    ],
+    "wordpress plugin readme stored xss vulnerability": [
+        "CVE-2025-8720"
+    ],
+    "local file inclusion wp travel engine": [
+        "CVE-2024-12272"
+    ],
+    "stored xss flatpress cms": [
+        "CVE-2025-44108"
+    ],
+    "litespeed cache csrf xss": [
+        "CVE-2024-3246"
+    ],
+    "wordpress subway sensitive information exposure": [
+        "CVE-2024-1678"
+    ],
+    "linux ceph dentry vulnerability": [
+        "CVE-2026-46052"
+    ],
+    "node.js oauth2 token exchange vulnerability": [
+        "CVE-2026-41213"
+    ],
+    "directory traversal php script": [
+        "CVE-2019-9064"
+    ],
+    "phpgurukul student record system sql injection": [
+        "CVE-2024-44630"
+    ],
+    "adobe experience manager stored xss": [
+        "CVE-2025-64850"
+    ],
+    "stored xss elementor plugin": [
+        "CVE-2024-5504",
+        "CVE-2025-2944"
+    ],
+    "wordpress ai chatbot xss": [
+        "CVE-2023-2742"
+    ],
+    "reflected xss squirrly seo plugin": [
+        "CVE-2021-25019"
+    ],
+    "websocket relay arbitrary js eval": [
+        "CVE-2026-40911"
+    ],
+    "mongodb unescaped media cell xss": [
+        "CVE-2021-21422"
+    ],
+    "dom-based xss opentrade": [
+        "CVE-2020-6847"
+    ],
+    "ibm websphere automation xss vulnerability": [
+        "CVE-2024-28775"
+    ],
+    "stored xss forumwp plugin": [
+        "CVE-2025-13746"
+    ],
+    "mysql 8.0.27 information schema vulnerability": [
+        "CVE-2022-21374"
+    ],
+    "wordpress retain live chat xss vulnerability": [
+        "CVE-2022-3391"
+    ],
+    "xss vulnerability in ari soft quiz plugin": [
+        "CVE-2023-47835"
+    ],
+    "wordpress contact-form-plugin xss": [
+        "CVE-2017-18491"
+    ],
+    "php script denial of service": [
+        "CVE-2018-15191"
+    ],
+    "wordpress plugin sql injection": [
+        "CVE-2022-4161"
+    ],
+    "next.js unhandledrejection vulnerabilities": [
+        "CVE-2022-36046"
+    ],
+    "arbitrary file upload woocommerce plugin": [
+        "CVE-2025-5746"
+    ],
+    "woocommerce multiple addresses privilege escalation": [
+        "CVE-2025-4335"
+    ],
+    "stored xss wti like post": [
+        "CVE-2020-8799"
+    ],
+    "mybb cross-poster xss vulnerability": [
+        "CVE-2021-39338"
+    ],
+    "wordpress mdtf code inclusion vulnerability": [
+        "CVE-2024-34434"
+    ],
+    "apache ant temp dir leak": [
+        "CVE-2020-1945"
+    ],
+    "wp store locator xss": [
+        "CVE-2026-3361"
+    ],
+    "uncontrolled search path privilege escalation": [
+        "CVE-2022-26032"
+    ],
+    "piwigo csrf xss rce exploit": [
+        "CVE-2024-26450"
+    ],
+    "wordpress comments by startbit xss": [
+        "CVE-2023-5295"
+    ],
+    "mysql innodb dos vulnerability": [
+        "CVE-2025-30693"
+    ],
+    "csv injection wordpress plugin": [
+        "CVE-2025-11576"
+    ],
+    "parse server file request crash": [
+        "CVE-2022-31089"
+    ],
+    "phpmyfaq download attachment vulnerability": [
+        "CVE-2026-24420"
+    ],
+    "stored xss grav form plugin": [
+        "CVE-2026-42842"
+    ],
+    "phpgurukul student study center management system sql injection": [
+        "CVE-2025-5232"
+    ],
+    "phpgurukul news portal csrf exploit": [
+        "CVE-2026-1142"
+    ],
+    "persistent xss mail_rcv": [
+        "CVE-2023-38582"
+    ],
+    "wordpress wp airbnb review slider xss": [
+        "CVE-2025-12520"
+    ],
+    "xss vulnerability terramaster tos 3.1.03": [
+        "CVE-2018-13357"
+    ],
+    "sql injection nex-formswordpress": [
+        "CVE-2023-2114"
+    ],
+    "wordpress member access plugin sensitive information exposure": [
+        "CVE-2024-11290"
+    ],
+    "oracle java se javafx vulnerability 8u371": [
+        "CVE-2023-22043"
+    ],
+    "php 7.1.5 preg_replaceoutofboundsexception": [
+        "CVE-2017-9118"
+    ],
+    "sql injection login php": [
+        "CVE-2023-41503"
+    ],
+    "mysql 8.0.36 optimizer vulnerability": [
+        "CVE-2024-21008"
+    ],
+    "ibm curam social program management xss": [
+        "CVE-2018-1900"
+    ]
+}
